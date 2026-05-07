@@ -1,1 +1,2 @@
+# Hi there, I am Jack Wiersma
 I am a Computer Science student at the University of Maryland, Baltimore County (UMBC), currently completing my Bachelor of Science and preparing to transition into graduate studies at UMBC. My technical focus is at the intersection of systems programming, Linux kernel development, and malware analysis. I am driven by the challenge of understanding low-level software architecture and building secure, high-performance systems.
